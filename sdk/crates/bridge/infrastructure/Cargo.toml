@@ -1,0 +1,17 @@
+[package]
+name = "bridge-infrastructure"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "SQLite schema bootstrap, host config setup, diagnostics, and optional echo UDS notifier."
+
+[dependencies]
+shared-api-domain.workspace = true
+bridge-domain.workspace = true
+rusqlite.workspace = true
+
+[lints]
+workspace = true

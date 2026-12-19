@@ -1,0 +1,17 @@
+[package]
+name = "leases-infrastructure"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "SQLite WAL lease and leadership fencing repository for collie."
+
+[dependencies]
+shared-api-domain.workspace = true
+leases-domain.workspace = true
+rusqlite.workspace = true
+
+[lints]
+workspace = true

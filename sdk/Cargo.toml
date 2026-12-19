@@ -1,0 +1,87 @@
+[workspace]
+resolver = "2"
+members = [
+  "crates/tasks/domain",
+  "crates/tasks/application",
+  "crates/tasks/infrastructure",
+  "crates/leases/domain",
+  "crates/leases/application",
+  "crates/leases/infrastructure",
+  "crates/worktree/domain",
+  "crates/worktree/application",
+  "crates/worktree/infrastructure",
+  "crates/bridge/domain",
+  "crates/bridge/application",
+  "crates/bridge/infrastructure",
+  "crates/bridge/presentation",
+  ".",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+rust-version = "1.85"
+repository = "https://github.com/mikhilraj/collie"
+authors = ["Rusty <5301274+mikhilraj@users.noreply.github.com>"]
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+todo = "deny"
+unimplemented = "deny"
+unreachable = "deny"
+
+[workspace.dependencies]
+shared-api-domain = { path = "../contracts/crates/shared/api/domain" }
+tasks-domain = { path = "crates/tasks/domain" }
+tasks-application = { path = "crates/tasks/application" }
+tasks-infrastructure = { path = "crates/tasks/infrastructure" }
+leases-domain = { path = "crates/leases/domain" }
+leases-application = { path = "crates/leases/application" }
+leases-infrastructure = { path = "crates/leases/infrastructure" }
+worktree-domain = { path = "crates/worktree/domain" }
+worktree-application = { path = "crates/worktree/application" }
+worktree-infrastructure = { path = "crates/worktree/infrastructure" }
+bridge-domain = { path = "crates/bridge/domain" }
+bridge-application = { path = "crates/bridge/application" }
+bridge-infrastructure = { path = "crates/bridge/infrastructure" }
+bridge-presentation = { path = "crates/bridge/presentation" }
+rusqlite = { version = "0.43", features = ["bundled"] }
+
+[package]
+name = "collie"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Local-first, Git-native multi-agent worktree lifecycle, TTL lease, task DAG, and leadership coordinator."
+
+[[bin]]
+name = "collie"
+path = "src/main.rs"
+
+[dependencies]
+shared-api-domain.workspace = true
+tasks-domain.workspace = true
+tasks-application.workspace = true
+tasks-infrastructure.workspace = true
+leases-domain.workspace = true
+leases-application.workspace = true
+leases-infrastructure.workspace = true
+worktree-domain.workspace = true
+worktree-application.workspace = true
+worktree-infrastructure.workspace = true
+bridge-domain.workspace = true
+bridge-application.workspace = true
+bridge-infrastructure.workspace = true
+bridge-presentation.workspace = true
+
+[lints]
+workspace = true

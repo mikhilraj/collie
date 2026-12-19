@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 200" width="840" height="200" role="img" aria-label="Collie — Local-first Git-native multi-agent coordinator">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="840" height="200" rx="16" fill="url(#bg)"/>
+  <rect x="24" y="24" width="792" height="152" rx="10" fill="none" stroke="#334155" stroke-width="1"/>
+  <rect x="44" y="54" width="4" height="92" rx="2" fill="url(#accent)"/>
+  <text x="66" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="44" font-weight="700" fill="#f8fafc" letter-spacing="2">collie</text>
+  <text x="252" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" fill="#34d399">◆ v0.1.0</text>
+  <text x="66" y="128" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="16" fill="#cbd5e1">Local-first, Git-native multi-agent worktree, TTL lease &amp; task DAG coordinator</text>
+  <text x="66" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#94a3b8">.git/collie/state.db  ·  git merge-tree preflight  ·  lead_epoch fencing  ·  9 MCP tools</text>
+  <g transform="translate(650, 56)" stroke="#38bdf8" stroke-width="1.8" fill="none">
+    <circle cx="30" cy="44" r="10" fill="#0f172a"/>
+    <circle cx="96" cy="18" r="9" fill="#0f172a" stroke="#34d399"/>
+    <circle cx="96" cy="44" r="9" fill="#0f172a" stroke="#38bdf8"/>
+    <circle cx="96" cy="70" r="9" fill="#0f172a" stroke="#a78bfa"/>
+    <path d="M40 40 L87 21 M40 44 L87 44 M40 48 L87 67" stroke="#64748b"/>
+    <circle cx="144" cy="44" r="11" fill="#0f172a" stroke="#f8fafc"/>
+    <path d="M105 21 L133 40 M105 44 L133 44 M105 67 L133 48" stroke="#34d399"/>
+  </g>
+</svg>

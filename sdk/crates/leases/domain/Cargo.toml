@@ -1,0 +1,15 @@
+[package]
+name = "leases-domain"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Pure TTL path/glob leases, glob overlap matcher, and leadership fencing rules for collie."
+
+[dependencies]
+shared-api-domain.workspace = true
+
+[lints]
+workspace = true

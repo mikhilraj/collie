@@ -1,0 +1,17 @@
+[package]
+name = "bridge-presentation"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "CLI and bounded stdio JSON-RPC 2.0 MCP server for collie."
+
+[dependencies]
+shared-api-domain.workspace = true
+bridge-domain.workspace = true
+bridge-application.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,16 @@
+[package]
+name = "leases-application"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Lease and leadership application services for collie."
+
+[dependencies]
+shared-api-domain.workspace = true
+leases-domain.workspace = true
+
+[lints]
+workspace = true

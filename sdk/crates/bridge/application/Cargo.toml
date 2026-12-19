@@ -1,0 +1,22 @@
+[package]
+name = "bridge-application"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Coordinator engine orchestrating tasks, leases, leadership, worktrees, setup, and doctor."
+
+[dependencies]
+shared-api-domain.workspace = true
+tasks-domain.workspace = true
+tasks-application.workspace = true
+leases-domain.workspace = true
+leases-application.workspace = true
+worktree-domain.workspace = true
+worktree-application.workspace = true
+bridge-domain.workspace = true
+
+[lints]
+workspace = true

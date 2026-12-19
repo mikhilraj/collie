@@ -1,0 +1,16 @@
+[package]
+name = "tasks-application"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Task DAG application use cases for collie."
+
+[dependencies]
+shared-api-domain.workspace = true
+tasks-domain.workspace = true
+
+[lints]
+workspace = true
